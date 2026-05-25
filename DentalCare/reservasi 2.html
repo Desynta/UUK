@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>DentalCare</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-nav">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="fa-solid fa-tooth"></i> DentalCare
+    </a>
+
+    <button class="navbar-toggler"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#navbarNav">
+
+      <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="layanan.html">Layanan</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="galery.html">Gallery</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+
+  <!-- FORM -->
+  <div class="reservation-container">
+
+    <h2>Form Reservasi</h2>
+
+    <form id="reservationForm">
+
+      <div class="input-group">
+        <label>Nama Lengkap</label>
+        <input type="text" placeholder="Masukkan nama" required>
+      </div>
+
+      <div class="input-group">
+        <label>No HP</label>
+        <input type="tel" placeholder="Masukkan nomor HP" required>
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="Masukkan email" required>
+      </div>
+
+      <div class="input-group">
+        <label>Pilih Dokter</label>
+        <select required>
+          <option value="">-- Pilih Dokter --</option>
+          <option>Drg. Amanda</option>
+          <option>Drg. Clara</option>
+          <option>Drg. Bima</option>
+          <option>Drg. Silva</option>
+          <option>Drg. Maya</option>
+          <option>Drg. Kevin</option>
+          <option>Drg. Alex</option>
+          <option>Drg. Amerta</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Jenis Perawatan</label>
+        <select required>
+          <option value="">-- Pilih Perawatan --</option>
+          <option>Scaling Gigi</option>
+          <option>Bleaching Gigi</option>
+          <option>Tambal Gigi</option>
+          <option>Cabut Gigi</option>
+          <option>Veneer Gigi</option>
+          <option>PSA</option>
+          <option>Crown Gigi</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Tanggal Reservasi</label>
+        <input type="date" required>
+      </div>
+
+      <div class="input-group">
+        <label>Keluhan</label>
+        <textarea placeholder="Tulis keluhan anda"></textarea>
+      </div>
+
+      <button type="submit" class="btn">
+        Reservasi Sekarang
+      </button>
+
+    </form>
+
+  </div>
+
+  <!-- POPUP -->
+  <div class="popup" id="popup">
+    <h3>Reservasi Berhasil!</h3>
+    <p>Terima kasih telah melakukan reservasi di DentalCare.</p>
+
+    <button onclick="closePopup()">
+      OK
+    </button>
+  </div>
+
+  <!-- Footer -->
+<footer class="footer">
+
+  <div class="container">
+
+    <div class="row">
+
+      <div class="col-md-4">
+        <h4>DentalCare</h4>
+        <p>
+          Klinik gigi terpercaya untuk senyum sehat Anda.
+        </p>
+      </div>
+
+      <div class="col-md-4">
+        <h4>Navigasi</h4>
+
+        <ul class="list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+      </div>
+
+      <div class="col-md-4">
+        <h4>Follow</h4>
+
+        <div class="social-icons">
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-x-twitter"></i>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
